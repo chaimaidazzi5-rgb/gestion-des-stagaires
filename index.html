@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gestion des Étudiants</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Gestion des Étudiants</h1>
+
+    <div class="form-section">
+      <h2>Ajouter / Modifier un étudiant</h2>
+      <form id="studentForm">
+        <input type="hidden" id="studentIndex" />
+
+        <div class="form-group">
+          <label for="nom">Nom complet</label>
+          <input type="text" id="nom" placeholder="Entrez le nom complet" required />
+        </div>
+
+        <div class="form-group">
+          <label for="age">Âge</label>
+          <input type="number" id="age" placeholder="Entrez l'âge" required />
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="Entrez l'email" required />
+        </div>
+
+        <div class="form-group">
+          <label for="groupe">Groupe</label>
+          <select id="groupe" required>
+            <option value="">-- Choisir un groupe --</option>
+            <option value="Groupe 1">Groupe 1</option>
+            <option value="Groupe 2">Groupe 2</option>
+            <option value="Groupe 3">Groupe 3</option>
+            <option value="Groupe 4">Groupe 4</option>
+            <option value="Groupe 5">Groupe 5</option>
+          </select>
+        </div>
+
+        <button type="submit" class="btn-ajouter">Enregistrer</button>
+      </form>
+    </div>
+
+    <div class="filter-section">
+      <label for="filterGroup">Filtrer par groupe :</label>
+      <select id="filterGroup">
+        <option value="Tous">Tous</option>
+        <option value="Groupe 1">Groupe 1</option>
+        <option value="Groupe 2">Groupe 2</option>
+        <option value="Groupe 3">Groupe 3</option>
+        <option value="Groupe 4">Groupe 4</option>
+        <option value="Groupe 5">Groupe 5</option>
+      </select>
+    </div>
+
+    <div class="table-section">
+      <h2>Liste des étudiants</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Nom</th>
+            <th>Âge</th>
+            <th>Email</th>
+            <th>Groupe</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody id="studentTableBody"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
